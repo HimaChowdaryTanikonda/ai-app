@@ -1,0 +1,20 @@
+{
+  "components": [
+    {
+      "type": "layoutGrid",
+      "columns": 2,
+      "children": [
+        {
+          "type": "stats",
+          "title": "Users",
+          "value": "1200"
+        },
+        {
+          "type": "stats",
+          "title": "Revenue",
+          "value": "$5400"
+        }
+      ]
+    }
+  ]
+}

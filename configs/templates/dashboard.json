@@ -1,0 +1,14 @@
+{
+  "components": [
+    {
+      "type": "stats",
+      "title": "Users",
+      "value": "1240"
+    },
+    {
+      "type": "stats",
+      "title": "Revenue",
+      "value": "$18,500"
+    }
+  ]
+}

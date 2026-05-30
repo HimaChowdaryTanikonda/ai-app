@@ -1,0 +1,16 @@
+{
+  "components": [
+    {
+      "type": "input",
+      "label": "Customer Name"
+    },
+    {
+      "type": "input",
+      "label": "Email"
+    },
+    {
+      "type": "button",
+      "text": "Create Customer"
+    }
+  ]
+}

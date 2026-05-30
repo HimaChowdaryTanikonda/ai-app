@@ -1,0 +1,17 @@
+{
+  "entity": "users",
+  "fields": [
+    {
+      "name": "id",
+      "type": "number"
+    },
+    {
+      "name": "name",
+      "type": "string"
+    },
+    {
+      "name": "email",
+      "type": "string"
+    }
+  ]
+}

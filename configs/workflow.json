@@ -1,0 +1,9 @@
+{
+  "name": "User Registration",
+  "steps": [
+    "Form Submission",
+    "Validation",
+    "Database Save",
+    "Email Notification"
+  ]
+}

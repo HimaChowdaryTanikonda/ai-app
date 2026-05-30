@@ -1,0 +1,21 @@
+{
+  "components": [
+    {
+      "type": "table",
+      "columns": [
+        "Name",
+        "Role"
+      ],
+      "rows": [
+        {
+          "Name": "John",
+          "Role": "Developer"
+        },
+        {
+          "Name": "Sarah",
+          "Role": "Designer"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "components": [
+    {
+      "type": "input",
+      "label": "Name"
+    },
+    {
+      "type": "input",
+      "label": "Feedback"
+    },
+    {
+      "type": "button",
+      "text": "Submit Feedback"
+    }
+  ]
+}

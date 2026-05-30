@@ -1,0 +1,18 @@
+{
+  "components": [
+    {
+      "type": "input",
+      "label": "Full Name",
+      "placeholder": "Enter your name"
+    },
+    {
+      "type": "input",
+      "label": "Email",
+      "placeholder": "Enter your email"
+    },
+    {
+      "type": "button",
+      "text": "Submit"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "components": [
+    {
+      "type": "table",
+      "columns": ["Item", "Stock"],
+      "rows": [
+        {
+          "Item": "Keyboard",
+          "Stock": "24"
+        },
+        {
+          "Item": "Mouse",
+          "Stock": "51"
+        }
+      ]
+    }
+  ]
+}
